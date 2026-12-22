@@ -43,8 +43,8 @@ developers, and link each item to its original GitHub Blog or Changelog source.
 Do not infer details that the sources do not support.
 
 Edit only `site/content/github-info.md`. If there is a relevant update, create
-one review-ready pull request using the configured safe output, with a concise
-summary and links to the sources, for Mona (`mona`) to review. Do not write
+one review-ready pull request for Mona (`mona`) to review using the configured
+safe output, with a concise summary and links to the sources. Do not write
 directly to the default branch or use another write mechanism.
 
 If neither source provides a relevant, sufficiently supported update, or the
