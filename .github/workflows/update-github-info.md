@@ -17,6 +17,7 @@ network:
     - defaults
     - copilot
     - github.blog
+    - awesome-copilot.github.com
     - github.com
 engine:
   id: copilot
@@ -34,12 +35,14 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch both
-`https://github.blog/latest/` and `https://github.blog/changelog/`.
+`https://github.blog/latest/` and `https://github.blog/changelog/`, and web fetch
+`https://awesome-copilot.github.com/workflows/`.
 
 Identify recent, factual updates that fit Mona's practical developer-focused
 editorial angle and the page's existing themes. Avoid repeating information
 already covered. Keep additions concise, explain why each item is useful to
-developers, and link each item to its original GitHub Blog or Changelog source.
+developers, and link each item to its original GitHub Blog, Changelog, or Awesome Copilot
+workflows source.
 Do not infer details that the sources do not support.
 
 Edit only `site/content/github-info.md`. If there is a relevant update, create
